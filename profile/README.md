@@ -2,7 +2,8 @@
 
 <p align="center">
   <strong>Pure Go Parsing Runtimes</strong><br>
-  Incremental, tree-sitter-compatible parsing for Go tools. Zero CGO. No foreign runtime.
+  Incremental, tree-sitter-compatible parsing for Go tools. Zero CGO. No foreign runtime.<br>
+  From the developers of the <a href="https://github.com/gogpu">GoGPU ecosystem</a>.
 </p>
 
 <p align="center">
