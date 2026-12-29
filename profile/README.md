@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/viridarius/.github/main/assets/logo.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/viridarius/.github/main/assets/logo.png">
+    <img src="https://raw.githubusercontent.com/viridarius/.github/main/assets/logo.png" alt="Viridarius logo" width="160" />
+  </picture>
+</p>
+
 <h1 align="center">Viridarius</h1>
 
 <p align="center">
