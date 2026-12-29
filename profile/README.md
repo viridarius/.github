@@ -38,10 +38,9 @@ and behaviour is checked against a fixed corpus on fixed hosts.
 
 | Project | Status | Description |
 |:--------|:------:|:------------|
-| **treesitter** | 🚧 In development | A pure-Go, incremental, tree-sitter-compatible parsing runtime for editors, highlighting, linters and code intelligence. |
+| **[treesitter](https://github.com/viridarius/treesitter)** | 🚧 In development | A pure-Go, incremental, tree-sitter-compatible parsing runtime for editors, highlighting, linters and code intelligence. |
 
-`treesitter` is in private development: the public API is not published yet. Releases and repositories will
-be announced here.
+`treesitter` is in early development: the repository is public, the public API is not published yet.
 
 ---
 
